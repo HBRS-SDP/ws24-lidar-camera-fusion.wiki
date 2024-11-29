@@ -18,9 +18,9 @@
 
 # Meeting Notes 29.11.2024
 * Discussion :
-> * . A recorded session for how to run our ROS bag files.
-> * . If the jupyter is down contact : mohammad.wasil@h-brs.de
-> * . Coming meeting will be on Wednesday 4th December 10:30 
+> * A recorded session for how to run our ROS bag files.
+> * If the jupyter is down contact : mohammad.wasil@h-brs.de
+> * Coming meeting will be on Wednesday 4th December 10:30 
 * Coming : 
 > * Muhammad : 
 > > 1. will check again with his access to the server. 
