@@ -7,4 +7,4 @@
 > 1 Test case should be implemented by the MVP.
 * Coming : 
 > Muhammad and Marco : Focus on the Preprocessing.
-> Chamil : Determine the testing framework, figure out how to modify the GitHub board and figure out how the documentation should look like.
+>>  Chamil : Determine the testing framework, figure out how to modify the GitHub board and figure out how the documentation should look like.
