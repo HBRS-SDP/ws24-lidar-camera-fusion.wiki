@@ -6,11 +6,9 @@
 > * Have Lens correction as an issue at the project board.
 > * 1 Test case should be implemented by the MVP.
 * Coming : 
-> * 
-***
-Muhammad and Marco : 
-> > * Focus on the Preprocessing.
+> * Muhammad and Marco : 
+> > 1. Focus on the Preprocessing.
 > * Chamil : 
-> > * Determine the testing framework.
-> > *  figure out how to modify the GitHub board.
-> > * figure out how the documentation should look like.
+> > 1. Determine the testing framework.
+> > 2. figure out how to modify the GitHub board.
+> > 3. figure out how the documentation should look like.
