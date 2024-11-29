@@ -14,7 +14,6 @@
 > > 1. Determine the testing framework.
 > > 2. figure out how to modify the GitHub board.
 > > 3. figure out how the documentation should look like.
-
 ***
 
 # Meeting Notes 29.11.2024
@@ -31,7 +30,4 @@
 > > 1. .
 > * Chamil : 
 > > 1. .
-> > 2. .
-> > 3. .
-
 ***
