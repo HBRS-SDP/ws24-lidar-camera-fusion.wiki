@@ -18,3 +18,20 @@
 ***
 
 # Meeting Notes 29.11.2024
+* Discussion :
+> * . 
+> * .
+> * .
+> * .
+> * .
+* Coming : 
+> * Muhammad : 
+> > 1. .
+> * Marco : 
+> > 1. .
+> * Chamil : 
+> > 1. .
+> > 2. .
+> > 3. .
+
+***
