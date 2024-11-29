@@ -1,1 +1,1 @@
-Here we share Minutes of the meeting in purpose of documentation.
+# Meeting Notes 19.11.2024
