@@ -18,16 +18,15 @@
 
 # Meeting Notes 29.11.2024
 * Discussion :
-> * .  
-> * .
-> * .
-> * .
-> * .
+> * . A recorded session for how to run our ROS bag files.
+> * . If the jupyter is down contact : mohammad.wasil@h-brs.de
+> * . Coming meeting will be on Wednesday 4th December 10:30 
 * Coming : 
 > * Muhammad : 
-> > 1. .
+> > 1. will check again with his access to the server. 
 > * Marco : 
-> > 1. .
+> > 1. Run the examples of r3live and export the maps.
+> > 2. Run the examples of livox_camera_calib and understand the calibration method.
 > * Chamil : 
-> > 1. .
+> > 1. Brennan will email him with the required tasks.
 ***
