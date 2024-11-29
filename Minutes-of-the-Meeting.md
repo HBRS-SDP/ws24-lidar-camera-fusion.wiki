@@ -18,7 +18,7 @@
 
 # Meeting Notes 29.11.2024
 * Discussion :
-> * . 
+> * .  
 > * .
 > * .
 > * .
