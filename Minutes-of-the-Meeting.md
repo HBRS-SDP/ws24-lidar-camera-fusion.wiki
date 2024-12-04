@@ -30,3 +30,12 @@
 > * Chamil : 
 > > 1. Brennan will email him with the required tasks.
 ***
+
+
+# Meeting Notes 04.12.2024
+* Discussion :
+> * R3LIVE : Format of inputs should be specified
+> * Make sure that we understand how to bridge our bag topics to R3LIVE topics.
+> * Test cases in repo as .py files, also we need to clean and organise the repo. 
+> * Coming meeting will be on Tuesday 10th December 10:30
+***
